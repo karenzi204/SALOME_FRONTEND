@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduFlow Home</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #3c4453;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logout {
+    background: #4da6ff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.search-box {
+    margin: 20px 0;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.categories {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.categories div {
+    cursor: pointer;
+}
+
+.categories img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.progress {
+    height: 8px;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    width: 70%;
+    height: 100%;
+    background: #4da6ff;
+    border-radius: 10px;
+}
+
+.courses {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.course {
+    width: 30%;
+}
+
+.course img {
+    width: 100%;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="logo">EduFlow</div>
+    <a href="login.html"><button class="logout">Logout</button></a>
+</div>
+
+<div class="search-box">
+    <input type="text" placeholder="Search for skills">
+</div>
+
+<div class="categories">
+    <div onclick="openPage('computer.html')">
+        <img src="d:\STUDIES\MY ADOBE XD\icon\bbbbbbb.jpg">
+        <p>Computer</p>
+    </div>
+    <div onclick="openPage('cooking.html')">
+        <img src="d:\STUDIES\MY ADOBE XD\icon\XXXXXXXX.jfif">
+        <p>Cooking</p>
+    </div>
+
+    <div onclick="openPage('finance.html')">
+        <img src="d:\STUDIES\MY ADOBE XD\icon\images (2).jfif">
+        <p>Finance</p>
+    </div>
+</div>
+
+<div class="card">
+    <h3>Continue Learning</h3>
+    <p>Intro to Computer skills <b>70%</b></p>
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+</div>
+
+<h3>Featured Courses</h3>
+
+<div class="courses">
+    <div class="course">
+        <img src="d:\STUDIES\MY ADOBE XD\icon\bbbbbbb.jpg">
+        <p>Computer skills</p>
+    </div>
+
+    <div class="course">
+        <img src="d:\STUDIES\MY ADOBE XD\icon\XXXXXXXX.jfif">
+        <p>Cooking</p>
+    </div>
+
+    <div class="course">
+        <img src="d:\STUDIES\MY ADOBE XD\icon\images (2).jfif">
+        <p>Money financing</p>
+    </div>
+</div>
+
+<script>
+function openPage(page) {
+    window.location.href = page;
+}
+</script>
+
+</body>
+</html>
